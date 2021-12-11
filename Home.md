@@ -2,12 +2,11 @@ Welcome to the ContractAutomataTool wiki!
 
 The Contract Automata Tool is an ongoing basic research activity about implementing and experimenting with new developments in the theoretical framework of contract automata. Contract automata are a formalism developed in the research area of foundations for services and distributed computing. They are used for specifying services' interface, called behavioural contracts, as finite-state automata, with functionalities for composing contracts and generating the orchestration or choreography of a composition of services, and with extensions to modalities (MSCA) and product lines (FMCA).
 
-The documentation of this software is available at <a href="https://davidebasile.github.io/ContractAutomataLib/">https://davidebasile.github.io/ContractAutomataLib/</a>
+The documentation of this software is available at <a href="https://davidebasile.github.io/ContractAutomataLib/">https://davidebasile.github.io/ContractAutomataLib/</a>.
 
 <h1>Service-oriented Computing and Contracts</h1>
 
-**What follows is an excerpt of SPLC 2017 publication, recently the tool has been equipped with 
- a choreography synthesis algorithm**
+**What follows is an excerpt of SPLC 2017 publication, for an earlier version of the software, lacking features such as the choreography synthesis algorithm**
  
 Service-oriented computing (SOC)  is a paradigm for distributed
 applications based on the publication, discovery and orchestration of
