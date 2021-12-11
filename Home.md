@@ -2,22 +2,7 @@ Welcome to the ContractAutomataTool wiki!
 
 The Contract Automata Tool is an ongoing basic research activity about implementing and experimenting with new developments in the theoretical framework of contract automata. Contract automata are a formalism developed in the research area of foundations for services and distributed computing. They are used for specifying services' interface, called behavioural contracts, as finite-state automata, with functionalities for composing contracts and generating the orchestration or choreography of a composition of services, and with extensions to modalities (MSCA) and product lines (FMCA).
 
-<h1>Documentation</h1>
-
-Basile, D., ter Beek, M.H., 2021, June. A Clean and Efficient Implementation of Choreography Synthesis for Behavioural Contracts. In Proceedings of the 23rd IFIP WG 6.1 International Conference, COORDINATION 2021, pages 225-238, https://doi.org/10.1007/978-3-030-78142-2_14
-
-Basile, D., ter Beek, M.H., Degano, P., Legay, A., Ferrari, G.L., Gnesi, S. and Di Giandomenico, F., 2020. Controller synthesis of service contracts with variability. Science of Computer Programming, vol. 187, pp. 102344. https://doi.org/10.1016/j.scico.2019.102344 (pdf at https://openportal.isti.cnr.it/data/2019/409807/2019_409807.published.pdf)
-
-Basile, D., ter Beek, M.H. and Pugliese, R., 2020. Synthesis of Orchestrations and Choreographies: Bridging the Gap between Supervisory Control and Coordination of Services. Logical Methods in Computer Science, vol. 16(2), pp. 9:1 - 9:29. https://doi.org/10.23638/LMCS-16(2:9)2020 (pdf at http://openportal.isti.cnr.it/data/2020/423262/2020_%20423262.published.pdf)
-
-Basile, D., Di Giandomenico, F. and Gnesi, S., 2017, September. FMCAT: Supporting Dynamic Service-based Product Lines. In Proceedings of the 21st International Systems and Software Product Line Conference (SPLC'17), Volume B. ACM, pp. 3-8. https://doi.org/10.1145/3109729.3109760 (pdf at http://openportal.isti.cnr.it/data/2017/386222/2017_386222.postprint.pdf)
-
-Basile, D., ter Beek, M.H. and Gnesi, S., 2018, September. Modelling and Analysis with Featured Modal Contract Automata. In Proceedings of the 22nd International Systems and Software Product Line Conference (SPLC'18), Volume 2. ACM, pp. 11-16. https://doi.org/10.1145/3236405.3236408 (pdf at http://openportal.isti.cnr.it/data/2018/391612/2018_391612.postprint.pdf)
-
-Basile, D., ter Beek, M.H., Di Giandomenico, F. and Gnesi, S., 2017, September. Orchestration of Dynamic Service Product Lines with Featured Modal Contract Automata. In Proceedings of the 21st International Systems and Software Product Line Conference (SPLC'17), Volume B. ACM, pp. 117-122. https://doi.org/10.1145/3109729.3109741 (pdf at http://openportal.isti.cnr.it/data/2017/376406/2017_376406.postprint.pdf)
-
-Basile, D., Di Giandomenico, F. and Gnesi, S., 2017, February. Enhancing Models Correctness through Formal Verification: A Case Study from the Railway Domain. In Proceedings of the 5th International Conference on Model-Driven Engineering and Software Development (MODELSWARD'17), Volume 1. SciTePress, pp. 679-686. https://doi.org/10.5220/0006291106790686 (pdf at http://openportal.isti.cnr.it/data/2017/386223/2017_386223.preprint.pdf)
-
+The documentation of this software is available at <a href="https://davidebasile.github.io/ContractAutomataLib/">https://davidebasile.github.io/ContractAutomataLib/</a>
 
 <h1>Service-oriented Computing and Contracts</h1>
 
