@@ -8,7 +8,7 @@ The developers' documentation is available on the README of this repository.
 
 <h1>Service-oriented Computing and Contracts</h1>
 
-**What follows is an excerpt of SPLC 2017 publication, for an earlier version of the software, lacking features such as the choreography synthesis algorithm**
+**What follows is an excerpt of SPLC 2017 publication, for an earlier version of this software dubbed FMCAT, lacking features such as the choreography synthesis algorithm**
  
 Service-oriented computing (SOC)  is a paradigm for distributed
 applications based on the publication, discovery and orchestration of
