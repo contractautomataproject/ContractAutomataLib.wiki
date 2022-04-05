@@ -6,6 +6,7 @@ The users documentation of this software is available at <a href="https://davide
 
 The developers' documentation is available on the README of this repository.
 
+<!--
 <h1>Service-oriented Computing and Contracts</h1>
 
 **What follows is an excerpt of SPLC 2017 publication, for an earlier version of this software dubbed FMCAT (see Legacy section in the README), lacking features such as the choreography synthesis algorithm**
@@ -226,3 +227,4 @@ add a fifth product `p5: R={receipt,invoice}, F={taxi}` (obtained by
 modifying the feature model), then this would be another canonical
 product and the union of the orchestrations of `p1` and `p5` would be
 the mpc of the service product line.
+-->
